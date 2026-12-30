@@ -652,3 +652,159 @@ img {
     font-size: 20px;
     font-weight: 600;
 }
+
+/* CTA */
+
+.cta-section {
+    height: 300px;
+    margin-top: 95px;
+    padding: 32px 0;
+}
+
+.cta-section h2 {
+    max-width: 900px;
+    margin: 0 auto 32px;
+    color: var(--heading);
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 76px;
+}
+
+.cta-btn {
+    width: 178px;
+    min-width: 178px;
+}
+
+
+/* Footer */
+
+.site-footer {
+    height: 328px;
+    padding: 64px 0;
+    background: var(--footer);
+    color: #f5f7fa;
+}
+
+.footer-container {
+    max-width: 1134px;
+    display: flex;
+    align-items: flex-start;
+    gap: 125px;
+}
+
+.footer-company {
+    flex: 0 0 350px;
+    max-width: 350px;
+}
+
+.footer-brand img {
+    display: block;
+    width: 191px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+.copyright {
+    margin-top: 40px;
+}
+
+.copyright p {
+    margin: 0;
+    color: #f5f7fa;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.copyright p:first-child {
+    margin-bottom: 8px;
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.12);
+    color: #fff;
+    font-size: 15px;
+    transition: background .2s ease;
+}
+
+.social-links a:hover {
+    background: var(--brand-green);
+}
+
+.footer-links {
+    flex: 1 1 auto;
+    display: grid;
+    grid-template-columns: 160px 160px minmax(220px, 255px);
+    gap: 30px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+}
+
+.footer-column a {
+    color: #f5f7fa;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.footer-column a:hover {
+    color: var(--brand-green);
+}
+
+.newsletter-form {
+    display: flex;
+    align-items: center;
+    width: 255px;
+    height: 40px;
+    margin-top: 0;
+    padding: 0 12px;
+    border-radius: 8px;
+    background: rgba(255,255,255,.18);
+}
+
+.newsletter-form input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+}
+
+.newsletter-form input::placeholder {
+    color: #d9dbe1;
+    opacity: 1;
+}
+
+.newsletter-form button {
+    border: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 18px;
+}
