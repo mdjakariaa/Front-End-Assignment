@@ -808,3 +808,572 @@ img {
     color: #fff;
     font-size: 18px;
 }
+
+/* Responsive Design */
+
+/* Large Desktop */
+
+@media (min-width: 1200px) {
+
+    .community-section .container,
+    .blog-section .container {
+        max-width: 1176px;
+    }
+
+}
+
+
+/* Laptop */
+
+@media (max-width: 1199.98px) {
+
+    .nav-container {
+        max-width: 100%;
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .main-menu {
+        gap: 20px;
+    }
+
+    .hero-container,
+    .clients-container,
+    .split-container,
+    .achievements-container,
+    .testimonial-container {
+        max-width: 960px;
+    }
+
+    .hero-container {
+        gap: 36px;
+    }
+
+    .hero-copy {
+        flex-basis: 55%;
+    }
+
+    .hero-art {
+        flex-basis: 36%;
+        width: 36%;
+    }
+
+    .split-art {
+        flex-basis: 38%;
+        width: 38%;
+    }
+
+    .split-copy {
+        flex-basis: 56%;
+    }
+
+    .testimonial-container {
+        gap: 48px;
+    }
+
+    .footer-container {
+        gap: 64px;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr 1fr 1.5fr;
+        gap: 24px;
+    }
+
+}
+
+
+/* Tablet */
+
+@media (max-width: 991.98px) {
+
+    .site-header .navbar {
+        padding: 12px 0;
+    }
+
+    .nav-container {
+        min-height: 60px;
+    }
+
+    .navbar-collapse {
+        padding: 18px 0 10px;
+    }
+
+    .main-menu {
+        align-items: flex-start;
+        gap: 4px;
+        margin: 8px 0 14px !important;
+    }
+
+    .nav-actions {
+        justify-content: flex-start;
+        padding-bottom: 10px;
+    }
+
+    .hero-section {
+        min-height: auto;
+        padding: 72px 0;
+    }
+
+    .clients-section,
+    .community-section,
+    .pixelgrade-section,
+    .achievements-section,
+    .calendar-section,
+    .testimonial-section,
+    .blog-section,
+    .cta-section,
+    .site-footer {
+        height: auto;
+    }
+
+    .clients-section,
+    .community-section,
+    .pixelgrade-section,
+    .achievements-section,
+    .calendar-section,
+    .testimonial-section,
+    .blog-section,
+    .cta-section {
+        margin-top: 40px;
+    }
+
+    .clients-section {
+        padding: 0 0 24px;
+    }
+
+    .community-section {
+        padding: 0 0 20px;
+    }
+
+    .pixelgrade-section,
+    .calendar-section {
+        padding: 32px 0;
+    }
+
+    .achievements-section {
+        padding: 44px 0;
+    }
+
+    .testimonial-section {
+        padding: 32px 0;
+    }
+
+    .blog-section {
+        padding: 0 0 24px;
+    }
+
+    .cta-section {
+        padding: 40px 0;
+    }
+
+    .site-footer {
+        padding: 48px 0;
+    }
+
+    .hero-container {
+        max-width: 720px;
+        flex-direction: column;
+        text-align: center;
+        gap: 44px;
+    }
+
+    .hero-copy {
+        max-width: 660px;
+        flex: auto;
+    }
+
+    .hero-copy h1,
+    .hero-copy p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-art {
+        flex: auto;
+        width: min(390px, 75%);
+    }
+
+    .client-logos {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px 70px;
+    }
+
+    .community-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        justify-content: center;
+    }
+
+    .blog-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .split-section {
+        padding: 56px 0;
+    }
+
+    .split-container {
+        min-height: auto;
+        flex-direction: column;
+        gap: 32px;
+        text-align: center;
+    }
+
+    .split-art {
+        width: min(442px, 75%);
+        flex: auto;
+    }
+
+    .split-copy {
+        max-width: 680px;
+        flex: auto;
+    }
+
+    .achievements-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 36px;
+    }
+
+    .achievements-copy {
+        max-width: 680px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .achievements-copy h2 {
+        max-width: 100%;
+    }
+
+    .metrics-grid {
+        max-width: 650px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .testimonial-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 28px;
+    }
+
+    .testimonial-image {
+        width: min(326px, 70vw);
+        height: min(326px, 70vw);
+        flex: auto;
+        margin: 0 auto;
+    }
+
+    .testimonial-content {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    .footer-company {
+        flex-basis: auto;
+    }
+
+    .footer-links {
+        width: 100%;
+    }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 767.98px) {
+
+    .nav-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .hero-section {
+        padding: 56px 0;
+    }
+
+    .hero-container {
+        padding-left: 22px;
+        padding-right: 22px;
+        gap: 34px;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(38px, 10vw, 48px);
+        letter-spacing: -1.2px;
+        line-height: 1.16;
+    }
+
+    .hero-copy p {
+        font-size: 15px;
+    }
+
+    .hero-art {
+        width: min(360px, 88%);
+    }
+
+    .clients-section {
+        padding: 0 0 24px;
+    }
+
+    .clients-section .section-heading h2 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .clients-section .section-heading p {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .client-logos {
+        gap: 24px 38px;
+        margin-top: 28px;
+    }
+
+    .client-logos img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .community-section {
+        padding: 0 0 32px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+        line-height: 1.25;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .community-heading {
+        height: auto;
+        padding: 0 10px;
+        margin-bottom: 24px;
+    }
+
+    .community-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .community-card {
+        max-width: 360px;
+        min-height: auto;
+        padding: 28px 26px;
+    }
+
+    .community-card h3 {
+        font-size: 24px;
+    }
+
+    .split-section {
+        padding: 32px 0;
+    }
+
+    .split-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .split-art {
+        width: min(340px, 88%);
+    }
+
+    .split-copy h2 {
+        font-size: 28px;
+        line-height: 1.28;
+    }
+
+    .split-copy p {
+        font-size: 14px;
+        line-height: 21px;
+        text-align: left;
+    }
+
+    .achievements-section {
+        padding: 44px 0;
+    }
+
+    .achievements-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .achievements-copy h2 {
+        font-size: 29px;
+        line-height: 1.25;
+    }
+
+    .achievements-copy p {
+        font-size: 15px;
+        line-height: 24px;
+    }
+
+    .metrics-grid {
+        gap: 26px 14px;
+    }
+
+    .metric-item {
+        gap: 9px;
+    }
+
+    .metric-icon {
+        flex-basis: 36px;
+        font-size: 31px;
+    }
+
+    .metric-item strong {
+        font-size: 20px;
+        line-height: 27px;
+    }
+
+    .metric-item span {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .testimonial-section {
+        padding: 40px 0;
+    }
+
+    .testimonial-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .testimonial-quote {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .testimonial-author strong {
+        font-size: 18px;
+    }
+
+    .testimonial-author span {
+        font-size: 14px;
+    }
+
+    .testimonial-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .testimonial-logos {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .customer-link {
+        font-size: 16px;
+    }
+
+    .blog-section {
+        padding: 40px 0 48px;
+    }
+
+    .blog-heading {
+        height: auto;
+        padding: 0 18px;
+        margin-bottom: 28px;
+    }
+
+    .blog-heading h2 {
+        font-size: 29px;
+    }
+
+    .blog-heading p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .blog-card {
+        max-width: 368px;
+    }
+
+    .blog-card-content h3 {
+        font-size: 18px;
+        line-height: 25px;
+    }
+
+    .cta-section {
+        padding: 44px 18px;
+    }
+
+    .cta-section h2 {
+        font-size: 34px;
+        line-height: 1.2;
+        margin-bottom: 24px;
+    }
+
+    .site-footer {
+        padding: 48px 0;
+    }
+
+    .footer-container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .footer-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 24px;
+    }
+
+    .newsletter-column {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* Small Mobile */
+
+@media (max-width: 420px) {
+
+    .metrics-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .metric-item {
+        align-items: flex-start;
+    }
+
+    .metric-icon {
+        flex-basis: 30px;
+        font-size: 27px;
+    }
+
+    .metric-item strong {
+        font-size: 17px;
+    }
+
+    .testimonial-logos img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .newsletter-form {
+        max-width: 100%;
+    }
+
+}

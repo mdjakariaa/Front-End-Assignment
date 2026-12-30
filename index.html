@@ -36,6 +36,57 @@
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Mobile navigation fallback
+
+    const navMenu = document.querySelector("#mainNav");
+
+    const navToggler = document.querySelector(".navbar-toggler");
+
+    if (!window.bootstrap && navToggler) {
+      navToggler.addEventListener("click", () => {
+        const isOpen = navMenu.classList.toggle("show");
+
+        navToggler.setAttribute("aria-expanded", String(isOpen));
+      });
+    }
+
+    // Close mobile menu after clicking a navigation link
+
+    document.querySelectorAll("#mainNav .nav-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        if (navMenu.classList.contains("show")) {
+          if (window.bootstrap) {
+            bootstrap.Collapse.getOrCreateInstance(navMenu).hide();
+          } else {
+            navMenu.classList.remove("show");
+          }
+        }
+      });
+    });
+
+    // Newsletter form demo
+
+    document
+      .querySelector(".newsletter-form")
+      .addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        const input = document.querySelector("#newsletter-email");
+
+        if (input.checkValidity()) {
+          alert(
+            "Thanks for subscribing! Connect the form to your mailing service to save subscribers.",
+          );
+
+          input.value = "";
+        }
+      });
+  </script>
+
   <body>
     <!-- Header -->
     <header class="site-header" id="home">
