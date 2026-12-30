@@ -199,3 +199,122 @@ img {
     width: 100%;
     height: auto;
 }
+
+/* Clients */
+
+.clients-section {
+    height: 190px;
+    margin-top: 40px;
+    padding: 0;
+}
+
+.clients-container {
+    max-width: 1176px;
+}
+
+.clients-section .section-heading h2 {
+    color: var(--ink);
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 44px;
+}
+
+.clients-section .section-heading p {
+    margin-top: 4px;
+    color: var(--ink);
+    font-size: 18px;
+    line-height: 24px;
+}
+
+.client-logos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    height: 98px;
+    margin-top: 16px;
+}
+
+.client-logos img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+
+/* Community */
+
+.community-section {
+    height: 416px;
+    margin-top: 40px;
+    padding: 0;
+}
+
+.community-heading {
+    height: 120px;
+    margin-bottom: 16px;
+}
+
+.community-heading h2 {
+    max-width: 542px;
+    margin: 0 auto;
+}
+
+.community-heading p {
+    margin-top: 8px;
+    line-height: 24px;
+}
+
+.community-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 299px));
+    justify-content: space-between;
+    gap: 24px;
+    margin: 0;
+}
+
+.community-cards > div {
+    display: flex;
+    justify-content: center;
+    width: auto;
+    padding: 0;
+}
+
+.community-card {
+    width: 100%;
+    max-width: 299px;
+    height: 280px;
+    padding: 24px 24px 22px;
+    border-radius: 8px;
+    background: #fff;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(171, 190, 209, .22);
+}
+
+.community-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 56px;
+    margin: 0 auto 16px;
+    color: var(--brand-green);
+    font-size: 48px;
+    line-height: 1;
+}
+
+.community-card h3 {
+    min-height: 72px;
+    margin: 0 0 12px;
+    color: var(--heading);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+}
+
+.community-card p {
+    margin: 0;
+    color: var(--body);
+    font-size: 14px;
+    line-height: 20px;
+}
