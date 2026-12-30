@@ -318,3 +318,156 @@ img {
     font-size: 14px;
     line-height: 20px;
 }
+
+/* Split Feature Sections */
+
+.split-section {
+    padding: 0;
+}
+
+.pixelgrade-section {
+    height: 433px;
+    margin-top: 42px;
+}
+
+.calendar-section {
+    height: 433px;
+    margin-top: 48px;
+}
+
+.split-container {
+    max-width: 1176px;
+    min-height: 433px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.split-art {
+    flex: 0 0 442px;
+    width: 442px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.split-art img {
+    display: block;
+    width: 100%;
+    max-height: 433px;
+    object-fit: contain;
+}
+
+.split-copy {
+    flex: 0 0 661px;
+    max-width: 661px;
+}
+
+.split-copy h2,
+.split-copy p {
+    max-width: 601px;
+}
+
+.split-copy h2 {
+    margin: 0 0 16px;
+    color: var(--heading);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 44px;
+}
+
+.split-copy p {
+    margin: 0;
+    color: var(--body);
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.split-copy .primary-btn {
+    margin-top: 32px;
+    width: 151px;
+    min-width: 151px;
+}
+
+
+/* Achievements */
+
+.achievements-section {
+    height: 288px;
+    margin-top: 48px;
+    padding: 64px 0;
+    background: var(--light);
+}
+
+.achievements-container {
+    max-width: 1176px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.achievements-copy {
+    flex: 1 1 540px;
+    max-width: 540px;
+}
+
+.achievements-copy h2 {
+    max-width: 408px;
+    margin: 0;
+    color: var(--heading);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 44px;
+}
+
+.achievements-copy h2 span {
+    color: var(--brand-green);
+}
+
+.achievements-copy p {
+    margin: 8px 0 0;
+    color: var(--ink);
+    font-size: 18px;
+    line-height: 32px;
+}
+
+.metrics-grid {
+    flex: 1 1 540px;
+    max-width: 540px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 30px;
+}
+
+.metric-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.metric-icon {
+    flex: 0 0 48px;
+    color: var(--brand-green);
+    font-size: 42px;
+    line-height: 1;
+    text-align: center;
+}
+
+.metric-item strong {
+    display: block;
+    color: var(--heading);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    white-space: nowrap;
+}
+
+.metric-item span {
+    display: block;
+    color: var(--body);
+    font-size: 16px;
+    line-height: 24px;
+}
