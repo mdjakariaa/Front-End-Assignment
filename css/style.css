@@ -32,3 +32,107 @@ a {
 img {
     max-width: 100%;
 }
+
+/* Header */
+
+.site-header {
+    min-height: 84px;
+    background: #fff;
+}
+
+.site-header .navbar {
+    min-height: 84px;
+    padding: 0;
+}
+
+.nav-container {
+    max-width: 1254px;
+    min-height: 84px;
+}
+
+.brand-logo {
+    display: block;
+    width: 154px;
+    height: 24px;
+}
+
+.main-menu {
+    gap: 50px;
+}
+
+.main-menu .nav-link {
+    padding: 10px 0 !important;
+    color: var(--ink);
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    transition: color .2s ease;
+}
+
+.main-menu .nav-link.active,
+.main-menu .nav-link:hover {
+    color: var(--brand-green);
+}
+
+.nav-actions {
+    gap: 14px;
+}
+
+.login-link {
+    color: #004682;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 12px;
+}
+
+.signup-btn {
+    width: 91px;
+    min-width: 91px;
+    min-height: 40px;
+    padding: 9px 18px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--brand-blue);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.signup-btn:hover,
+.primary-btn:hover {
+    background: #005fc1;
+}
+
+/* Shared Components */
+
+.primary-btn {
+    display: inline-flex;
+    width: max-content;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 52px;
+    padding: 14px 32px;
+    border: 0;
+    border-radius: 4px;
+    background: var(--brand-blue);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: var(--heading);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.22;
+}
+
+.section-heading p {
+    margin: 12px auto 0;
+    color: var(--body);
+    font-size: 16px;
+    line-height: 24px;
+}
